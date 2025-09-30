@@ -1,0 +1,225 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: linear-gradient(135deg, #e1f5fe 0%, #b3e5fc 100%);
+  --foreground: #0d47a1;
+  --card: rgba(255, 255, 255, 0.9);
+  --card-foreground: #0d47a1;
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #0d47a1;
+  --primary: #006064;
+  --primary-foreground: #ffffff;
+  --secondary: #4fc3f7;
+  --secondary-foreground: #0d47a1;
+  --muted: rgba(224, 247, 250, 0.8);
+  --muted-foreground: #0277bd;
+  --accent: #26c6da;
+  --accent-foreground: #ffffff;
+  --destructive: #d32f2f;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 96, 100, 0.2);
+  --input: transparent;
+  --input-background: rgba(255, 255, 255, 0.8);
+  --switch-background: #4fc3f7;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(0, 96, 100, 0.3);
+  --chart-1: #006064;
+  --chart-2: #0277bd;
+  --chart-3: #26c6da;
+  --chart-4: #4fc3f7;
+  --chart-5: #81d4fa;
+  --radius: 0.75rem;
+  --sidebar: rgba(255, 255, 255, 0.9);
+  --sidebar-foreground: #0d47a1;
+  --sidebar-primary: #006064;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(224, 247, 250, 0.8);
+  --sidebar-accent-foreground: #0277bd;
+  --sidebar-border: rgba(0, 96, 100, 0.2);
+  --sidebar-ring: rgba(0, 96, 100, 0.3);
+  
+  /* Ocean-specific variables */
+  --ocean-deep: #0d47a1;
+  --ocean-medium: #1976d2;
+  --ocean-light: #42a5f5;
+  --ocean-surface: #e3f2fd;
+  --teal-dark: #006064;
+  --teal-medium: #00838f;
+  --teal-light: #26c6da;
+  --wave-gradient: linear-gradient(45deg, #006064, #0277bd, #26c6da);
+}
+
+.dark {
+  /* Deep Ocean Dark Theme - Like being underwater with minimal light */
+  --background: linear-gradient(180deg, #001a2e 0%, #000a14 50%, #000000 100%);
+  --foreground: #8fcfde;
+  --card: rgba(0, 26, 46, 0.85);
+  --card-foreground: #8fcfde;
+  --popover: rgba(0, 15, 30, 0.95);
+  --popover-foreground: #8fcfde;
+  --primary: #00bcd4;
+  --primary-foreground: #000a14;
+  --secondary: #004d5c;
+  --secondary-foreground: #8fcfde;
+  --muted: rgba(0, 38, 58, 0.5);
+  --muted-foreground: #4a8fa0;
+  --accent: #00e5ff;
+  --accent-foreground: #000a14;
+  --destructive: #ff5252;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 188, 212, 0.15);
+  --input: transparent;
+  --input-background: rgba(0, 38, 58, 0.4);
+  --switch-background: #00bcd4;
+  --ring: rgba(0, 229, 255, 0.3);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: #00bcd4;
+  --chart-2: #26c6da;
+  --chart-3: #4dd0e1;
+  --chart-4: #80deea;
+  --chart-5: #b2ebf2;
+  --sidebar: rgba(0, 26, 46, 0.9);
+  --sidebar-foreground: #8fcfde;
+  --sidebar-primary: #00bcd4;
+  --sidebar-primary-foreground: #000a14;
+  --sidebar-accent: rgba(0, 38, 58, 0.6);
+  --sidebar-accent-foreground: #8fcfde;
+  --sidebar-border: rgba(0, 188, 212, 0.15);
+  --sidebar-ring: rgba(0, 229, 255, 0.3);
+  
+  /* Deep Ocean specific variables */
+  --ocean-abyss: #000a14;
+  --ocean-deep-dark: #001a2e;
+  --ocean-medium-dark: #003d52;
+  --bioluminescent: #00e5ff;
+  --bioluminescent-glow: rgba(0, 229, 255, 0.2);
+}
+
+/* Bioluminescent glow effect for dark mode */
+.dark .animate-pulse {
+  animation: bioluminescent-pulse 3s ease-in-out infinite;
+}
+
+@keyframes bioluminescent-pulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+  }
+  50% {
+    opacity: 0.7;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
